@@ -1,0 +1,32 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+
+# Runtime data
+data/uploads/*
+data/frames/*
+outputs/detections/*
+outputs/reports/*
+
+# Keep folders
+!data/uploads/.gitkeep
+!data/frames/.gitkeep
+!outputs/detections/.gitkeep
+!outputs/reports/.gitkeep
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# Model files
+*.pt
+*.onnx
+*.engine
+
+# Streamlit
+.streamlit/secrets.toml
